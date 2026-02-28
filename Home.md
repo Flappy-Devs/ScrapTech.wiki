@@ -1,4 +1,4 @@
-# ♻️ Project Overview: App Thu Mua Phế Liệu - VeChaiTech
+# ♻️ Tổng quan Dự án: App Thu Mua Phế Liệu - VeChaiTech
 
 > **"Thu gom minh bạch - Sạch nhà, Xanh đất nước"**
 
