@@ -18,10 +18,10 @@ Dự án hướng tới các mục tiêu chính sau:
 ## 🧭 3. Điều hướng Wiki
 Dưới đây là các tài liệu chi tiết trong tiến trình nghiên cứu và phát triển sản phẩm của nhóm:
 
-* 📊 **[[Market Research]]**: Nghiên cứu 5 sản phẩm/đối thủ trên thị trường và phân tích khoảng trống cơ hội (Gaps/Opportunities).
-* 📈 **[[Business Canvas]]**: Mô hình kinh doanh tinh gọn và Đề xuất giá trị độc nhất (Unique Value Proposition) của ứng dụng.
+* 📊 **[[Market Research]]**: Nghiên cứu 5 sản phẩm trên thị trường và phân tích cơ hội, thiếu sót.
+* 📈 **[[Business Canvas]]**: Mô hình kinh doanh tinh gọn và Đề xuất giá trị độc nhất của ứng dụng.
 * ⭐ **[[MVP Features]]**: Danh sách các tính năng cốt lõi cho phiên bản đầu tiên, được ưu tiên dựa trên Ma trận Impact-Effort.
 * 🔄 **[[User Flows]]**: Biểu đồ luồng người dùng cho các tính năng quan trọng nhất (VD: Đặt lịch thu gom, Ước tính giá).
 
 ---
-*Wiki maintained by Team Flappy Devs*
+*Wiki maintained by **Team Flappy Devs***
