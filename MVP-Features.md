@@ -35,7 +35,7 @@ Việc bán phế liệu hiện nay còn nhiều bất cập:
 
 ## 2. Danh Sách Toàn Bộ Tính Năng
 
-### Nhóm A — Đặt Lịch Thu Gom *(Tính năng cốt lõi theo yêu cầu)*
+### Nhóm A — Đặt Lịch Thu Gom
 
 | ID | Tính Năng | Mô Tả |
 |----|-----------|-------|
