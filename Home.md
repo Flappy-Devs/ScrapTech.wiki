@@ -1,9 +1,9 @@
-# ♻️ Tổng quan Dự án: App Thu Mua Phế Liệu - VeChaiTech
+# ♻️ Tổng quan Dự án: App Thu Mua Phế Liệu - ScrapTech
 
 > **"Thu gom minh bạch - Sạch nhà, Xanh đất nước"**
 
 ## 📖 1. Mục đích dự án
-**VeChaiTech** là một ứng dụng di động thông minh đóng vai trò cầu nối trực tiếp giữa người dân (hộ gia đình, dân văn phòng, cửa hàng nhỏ) có nhu cầu xử lý, thanh lý phế liệu và các đơn vị, cá nhân thu gom. 
+**ScrapTech** là một ứng dụng di động thông minh đóng vai trò cầu nối trực tiếp giữa người dân (hộ gia đình, dân văn phòng, cửa hàng nhỏ) có nhu cầu xử lý, thanh lý phế liệu và các đơn vị, cá nhân thu gom. 
 
 Dự án ra đời nhằm số hóa và giải quyết những "nỗi đau" của phương thức thu mua ve chai truyền thống (như thiếu minh bạch về giá, cân đo không chuẩn, thời gian chờ đợi thụ động), từ đó biến việc thanh lý phế liệu trở thành một trải nghiệm **Tiện lợi, Minh bạch và Tiết kiệm thời gian**.
 
