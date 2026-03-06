@@ -1,17 +1,6 @@
-# 🗑️ MVP - Hệ Thống Thu Gom Phế Liệu
+# Flappy-Devs — Hệ Thống Thu Gom Phế Liệu*
 
-> **Wiki này mô tả Sản Phẩm Tối Thiểu Dùng Được (MVP)** cho nền tảng kết nối người bán phế liệu với đơn vị thu mua, sử dụng Impact-Effort Matrix để xác định ưu tiên tính năng.
-
----
-
-## 📋 Mục Lục
-
-1. [Tổng Quan Sản Phẩm](#1-tổng-quan-sản-phẩm)
-2. [Danh Sách Toàn Bộ Tính Năng](#2-danh-sách-toàn-bộ-tính-năng)
-3. [Impact-Effort Matrix](#3-impact-effort-matrix)
-4. [Tính Năng Cốt Lõi MVP](#4-tính-năng-cốt-lõi-mvp)
-5. [Lý Do Lựa Chọn](#5-lý-do-lựa-chọn)
-6. [Lộ Trình Phát Triển](#6-lộ-trình-phát-triển)
+> **Tài liệu này mô tả phiên bản đầu tiên (MVP)** cho nền tảng kết nối người bán phế liệu với đơn vị thu mua, sử dụng Ma trận Tác động - Công sức (Impact-Effort Matrix) để xác định ưu tiên tính năng.
 
 ---
 
@@ -20,17 +9,18 @@
 ### Vấn Đề Cần Giải Quyết
 
 Việc bán phế liệu hiện nay còn nhiều bất cập:
-- Người bán không biết **giá thị trường** tại thời điểm hiện tại
-- Khó **đặt lịch** thu mua linh hoạt, phải chờ xe đi qua
-- Không có **minh bạch** về loại phế liệu và giá cả
-- Thiếu **kết nối trực tiếp** giữa người bán và đơn vị thu mua uy tín
+- Người bán không nắm được giá thị trường ở thời điểm hiện tại.
+- Khó đặt lịch thu mua linh hoạt, thường phải chờ xe đi ngang qua.
+- Thiếu minh bạch về phân loại phế liệu và giá cả.
+- Chưa có kênh kết nối trực tiếp giữa người bán và các vựa thu mua uy tín.
 
 ### Đối Tượng Người Dùng
 
 | Nhóm | Mô tả |
 |------|-------|
-| 🏠 **Người bán** | Hộ gia đình, văn phòng có phế liệu cần bán | 
-| 🚛 **Đơn vị thu mua/admin** | Vựa ve chai, công ty tái chế |
+| **Người bán** | Hộ gia đình, văn phòng có phế liệu cần bán | 
+| **Đơn vị thu mua / Quản lý** | Vựa ve chai, công ty tái chế |
+
 ---
 
 ## 2. Danh Sách Toàn Bộ Tính Năng
@@ -39,288 +29,240 @@ Việc bán phế liệu hiện nay còn nhiều bất cập:
 
 | ID | Tính Năng | Mô Tả |
 |----|-----------|-------|
-| A1 | 📸 **Chụp ảnh phế liệu** | Người dùng chụp hoặc tải ảnh phế liệu cần bán |
-| A2 | 🗂️ **Chọn loại phế liệu** | Phân loại: sắt, nhôm, đồng, giấy, nhựa, điện tử... |
-| A3 | 💰 **Xem giá phế liệu real-time** | Hiển thị bảng giá thu mua tại thời điểm đặt lịch |
-| A4 | 📅 **Hẹn giờ thu mua** | Chọn ngày, khung giờ phù hợp |
-| A5 | 📍 **Chọn địa chỉ thu mua** | Nhập hoặc dùng GPS tự động lấy vị trí |
+| A1 | Chụp ảnh phế liệu | Người dùng chụp hoặc tải ảnh phế liệu cần bán |
+| A2 | Chọn loại phế liệu | Phân loại: sắt, nhôm, đồng, giấy, nhựa, điện tử... |
+| A3 | Xem giá cập nhật | Hiển thị bảng giá thu mua tại thời điểm đặt lịch |
+| A4 | Hẹn giờ thu mua | Chọn ngày, khung giờ phù hợp |
+| A5 | Chọn địa chỉ | Nhập tay hoặc dùng định vị để lấy vị trí |
 
 ### Nhóm B — Quản Lý Tài Khoản
 
 | ID | Tính Năng | Mô Tả |
 |----|-----------|-------|
-| B1 | 🔐 **Đăng ký / Đăng nhập** | Xác thực qua số điện thoại (OTP) |
-| B2 | 👤 **Hồ sơ người dùng** | Tên, địa chỉ, lịch sử giao dịch |
-| B3 | 📒 **Sổ địa chỉ** | Lưu nhiều địa chỉ thu gom thường dùng |
+| B1 | Đăng ký / Đăng nhập | Xác thực qua số điện thoại (Mã OTP) |
+| B2 | Hồ sơ người dùng | Tên, địa chỉ, lịch sử giao dịch |
+| B3 | Sổ địa chỉ | Lưu nhiều địa chỉ thu gom thường dùng |
 
 ### Nhóm C — Theo Dõi & Thông Báo
 
 | ID | Tính Năng | Mô Tả |
 |----|-----------|-------|
-| C1 | 🔔 **Thông báo xác nhận lịch** | Push notification khi lịch được xác nhận |
-| C2 | 🚛 **Theo dõi trạng thái đơn** | Chờ xác nhận → Đã xác nhận → Đang đến → Hoàn thành |
-| C3 | ⏰ **Nhắc nhở trước giờ thu** | Gửi nhắc nhở 1 giờ trước lịch hẹn |
-| C4 | 📲 **Thông báo thay đổi giá** | Cảnh báo khi giá phế liệu biến động mạnh |
+| C1 | Thông báo chốt lịch | Gửi thông báo trên ứng dụng khi lịch được chốt |
+| C2 | Theo dõi đơn hàng | Chờ xác nhận -> Đã xác nhận -> Đang đến -> Hoàn thành |
+| C3 | Nhắc nhở trước giờ | Gửi thông báo 1 giờ trước lịch hẹn |
+| C4 | Cảnh báo đổi giá | Thông báo khi giá phế liệu biến động mạnh |
 
 ### Nhóm D — Thanh Toán & Giao Dịch
 
 | ID | Tính Năng | Mô Tả |
 |----|-----------|-------|
-| D1 | 🧾 **Lịch sử giao dịch** | Xem lại các lần bán, số tiền nhận được |
-| D2 | 💳 **Thanh toán điện tử** | Chuyển khoản qua ví điện tử / ngân hàng |
-| D3 | 🏅 **Tích điểm thưởng** | Điểm tích lũy đổi ưu đãi cho người bán thường xuyên |
+| D1 | Lịch sử giao dịch | Xem lại các lần bán, số tiền đã nhận |
+| D2 | Thanh toán điện tử | Chuyển khoản qua ví điện tử / ngân hàng |
+| D3 | Tích điểm thưởng | Điểm tích lũy đổi ưu đãi cho người dùng thường xuyên |
 
 ### Nhóm E — Đánh Giá & Cộng Đồng
 
 | ID | Tính Năng | Mô Tả |
 |----|-----------|-------|
-| E1 | ⭐ **Đánh giá đơn vị thu mua** | Rating và nhận xét sau mỗi lần giao dịch |
-| E2 | 💬 **Chat với đơn vị thu mua** | Nhắn tin trực tiếp để thỏa thuận chi tiết |
-| E3 | 📰 **Tin tức tái chế** | Bài viết về môi trường, hướng dẫn phân loại rác |
+| E1 | Đánh giá thu mua | Chấm điểm và nhận xét sau mỗi lần giao dịch |
+| E2 | Chat với thu mua | Nhắn tin trực tiếp để trao đổi chi tiết |
+| E3 | Tin tức tái chế | Bài viết về môi trường, hướng dẫn phân loại rác |
 
 ### Nhóm F — Quản Trị Hệ Thống
 
 | ID | Tính Năng | Mô Tả |
 |----|-----------|-------|
-| F1a | 📋 **Danh sách đơn hàng** | App xem toàn bộ đơn: lọc theo ngày, trạng thái, khu vực |
-| F1b | 🔍 **Chi tiết đơn hàng** | Xem ảnh phế liệu, loại, ước tính khối lượng, thông tin người đặt + địa chỉ, giờ hẹn + bản đồ lộ trình, lịch sử thay đổi trạng thái |
-| F1c | ✅ **Xác nhận / Từ chối đơn** | Admin duyệt hoặc từ chối đơn, có thể chỉnh sửa giờ hẹn khi xác nhận |
-| F1d | 🔄 **Cập nhật trạng thái đơn** | Đánh dấu "Đang đến" và "Hoàn thành" theo tiến trình thực tế |
-| F2 | 💹 **Quản lý bảng giá** | Cập nhật giá theo thị trường, theo khu vực |
-| F3 | 🗺️ **Quản lý vùng phục vụ** | Định nghĩa vùng hoạt động của từng đơn vị thu mua |
+| F1a | Danh sách đơn hàng | Xem toàn bộ đơn: lọc theo ngày, trạng thái, khu vực |
+| F1b | Chi tiết đơn hàng | Xem ảnh, loại hàng, khối lượng dự kiến, người đặt, giờ hẹn, bản đồ |
+| F1c | Xác nhận / Từ chối | Duyệt hoặc từ chối đơn, có thể đổi giờ hẹn khi xác nhận |
+| F1d | Cập nhật tiến độ | Đánh dấu "Đang đến" và "Hoàn thành" theo thực tế |
+| F2 | Quản lý bảng giá | Cập nhật giá theo thị trường, theo khu vực |
+| F3 | Quản lý vùng phục vụ | Thiết lập khu vực hoạt động của từng đơn vị thu mua |
 
 ---
 
-## 3. Impact-Effort Matrix
+## 3. Ma Trận Đánh Giá Tính Năng (Impact - Effort)
 
-Ma trận phân loại tính năng theo **Tác động đến người dùng** (Impact) và **Nỗ lực phát triển** (Effort):
+Phân loại tính năng dựa trên **Mức độ tác động đến người dùng** (Impact) và **Công sức phát triển** (Effort):
 
-```
-    HIGH IMPACT
-         │
-   Quick │ Strategic
-    Wins │  Bets
-  ───────┼───────────
-   Small │  Time
-  Tasks  │ Sinks
-         │
-    LOW IMPACT
+```text
+    TÁC ĐỘNG CAO
+         |
+   Dễ Làm| Cần Đầu Tư
+Hiệu Quả | Lâu Dài
+  -------+-----------
+Việc Nhỏ | Tốn Công
+Dễ Làm   | Ít Hiệu Quả
+         |
+    TÁC ĐỘNG THẤP
     
-  LOW EFFORT ──── HIGH EFFORT
+ CÔNG SỨC ÍT ---- CÔNG SỨC NHIỀU
 ```
 
 ### Bảng Đánh Giá Chi Tiết
 
-| ID | Tính Năng | Impact (1-5) | Effort (1-5) | Phân Loại | MVP? |
+| ID | Tính Năng | Tác Động (1-5) | Công Sức (1-5) | Phân Loại | Làm MVP? |
 |----|-----------|:---:|:---:|-----------|:---:|
-| **A1** | Chụp ảnh phế liệu | 5 | 2 | 🟢 Quick Win | ✅ |
-| **A2** | Chọn loại phế liệu | 5 | 2 | 🟢 Quick Win | ✅ |
-| **A3** | Xem giá real-time | 5 | 3 | 🟢 Quick Win | ✅ |
-| **A4** | Hẹn giờ thu mua | 5 | 3 | 🟢 Quick Win | ✅ |
-| **A5** | Chọn địa chỉ (GPS) | 5 | 2 | 🟢 Quick Win | ✅ |
-| **B1** | Đăng ký / Đăng nhập | 5 | 2 | 🟢 Quick Win | ✅ |
-| **C1** | Thông báo xác nhận | 5 | 2 | 🟢 Quick Win | ✅ |
-| **C2** | Theo dõi trạng thái | 4 | 3 | 🟢 Quick Win | ✅ |
-| **F2** | Quản lý bảng giá | 5 | 3 | 🟢 Quick Win | ✅ |
-| **B2** | Hồ sơ người dùng | 3 | 2 | 🟡 Small Task | ✅ |
-| **D1** | Lịch sử giao dịch | 4 | 2 | 🟢 Quick Win | ✅ |
-| **E1** | Đánh giá thu mua | 4 | 2 | 🟢 Quick Win | ✅ |
-| **C3** | Nhắc nhở trước giờ | 3 | 2 | 🟡 Small Task | ⬜ |
-| **B3** | Sổ địa chỉ | 3 | 2 | 🟡 Small Task | ⬜ |
-| **E2** | Chat với thu mua | 4 | 4 | 🔵 Strategic Bet | ⬜ |
-| **D2** | Thanh toán điện tử | 4 | 4 | 🔵 Strategic Bet | ⬜ |
-| **D3** | Tích điểm thưởng | 3 | 3 | 🔵 Strategic Bet | ⬜ |
-| **C4** | Thông báo biến động giá | 3 | 3 | 🔵 Strategic Bet | ⬜ |
-| **F1a** | Danh sách đơn hàng (app) | 5 | 2 | 🟢 Quick Win | ✅ |
-| **F1b** | Chi tiết đơn hàng | 5 | 3 | 🟢 Quick Win | ✅ |
-| **F1c** | Xác nhận / Từ chối / Chỉnh giờ | 5 | 3 | 🟢 Quick Win | ✅ |
-| **F1d** | Cập nhật trạng thái đơn | 5 | 2 | 🟢 Quick Win | ✅ |
-| **F3** | Quản lý vùng phục vụ | 3 | 4 | 🔴 Time Sink | ⬜ |
-| **E3** | Tin tức tái chế | 2 | 3 | 🔴 Time Sink | ⬜ |
-
-### Biểu Đồ Ma Trận
-
-```
-HIGH IMPACT (5)
-     │
-  5  │  A3 A4 F1b F1c    A1 A2 A5 B1 C1
-     │  F2                D1 E1 F1a F1d
-  4  │            E2      C2
-     │            D2
-  3  │  C4 D3    C3 B3
-     │  F3
-  2  │         E3
-     │
-  1  │
-     └──────────────────────────────────
-LOW  1     2     3     4     5   HIGH
-IMPACT             EFFORT
-         
-  🟢 Quick Win (High Impact, Low Effort)      → ƯU TIÊN NGAY
-  🔵 Strategic Bet (High Impact, High Effort) → KẾ HOẠCH SAU
-  🟡 Small Task (Low Impact, Low Effort)      → LÀM KHI RẢNH
-  🔴 Time Sink (Low Impact, High Effort)      → TRÁNH / BỎ QUA
-```
+| **A1** | Chụp ảnh phế liệu | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **A2** | Chọn loại phế liệu | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **A3** | Xem giá cập nhật | 5 | 3 | Dễ làm, Hiệu quả cao | ✅ |
+| **A4** | Hẹn giờ thu mua | 5 | 3 | Dễ làm, Hiệu quả cao | ✅ |
+| **A5** | Chọn địa chỉ (Định vị) | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **B1** | Đăng ký / Đăng nhập | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **C1** | Thông báo chốt lịch | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **C2** | Theo dõi đơn hàng | 4 | 3 | Dễ làm, Hiệu quả cao | ✅ |
+| **F2** | Quản lý bảng giá | 5 | 3 | Dễ làm, Hiệu quả cao | ✅ |
+| **B2** | Hồ sơ người dùng | 3 | 2 | Việc nhỏ dễ làm | ✅ |
+| **D1** | Lịch sử giao dịch | 4 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **E1** | Đánh giá thu mua | 4 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **C3** | Nhắc nhở trước giờ | 3 | 2 | Việc nhỏ dễ làm | ⬜ |
+| **B3** | Sổ địa chỉ | 3 | 2 | Việc nhỏ dễ làm | ⬜ |
+| **E2** | Chat với thu mua | 4 | 4 | Cần đầu tư lâu dài | ⬜ |
+| **D2** | Thanh toán điện tử | 4 | 4 | Cần đầu tư lâu dài | ⬜ |
+| **D3** | Tích điểm thưởng | 3 | 3 | Cần đầu tư lâu dài | ⬜ |
+| **C4** | Cảnh báo đổi giá | 3 | 3 | Cần đầu tư lâu dài | ⬜ |
+| **F1a**| Danh sách đơn hàng | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **F1b**| Chi tiết đơn hàng | 5 | 3 | Dễ làm, Hiệu quả cao | ✅ |
+| **F1c**| Xác nhận / Từ chối | 5 | 3 | Dễ làm, Hiệu quả cao | ✅ |
+| **F1d**| Cập nhật tiến độ | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
+| **F3** | Quản lý vùng phục vụ| 3 | 4 | Tốn công ít hiệu quả | ⬜ |
+| **E3** | Tin tức tái chế | 2 | 3 | Tốn công ít hiệu quả | ⬜ |
 
 ---
 
-## 4. Tính Năng Cốt Lõi MVP
+## 4. Các Tính Năng Cốt Lõi Cho MVP
 
-Dựa trên ma trận, MVP bao gồm **16 tính năng** trong góc phần tư **Quick Win** và một số **Small Task** thiết yếu:
+Dựa trên bảng đánh giá, phiên bản đầu tiên (MVP) sẽ tập trung vào **16 tính năng** mang lại hiệu quả cao nhất với chi phí phát triển thấp nhất:
 
-### 🎯 Luồng 1 — Người Bán Đặt Lịch Thu Gom
+### Luồng 1 — Người Bán Đặt Lịch Thu Gom
 
-```
-[1] Đăng ký/Đăng nhập (B1)
-        ↓
+```text
+[1] Đăng ký / Đăng nhập (B1)
+        |
 [2] Chụp ảnh phế liệu (A1)
-        ↓
+        |
 [3] Chọn loại phế liệu (A2)
-        ↓
-[4] Xem giá real-time (A3)
-        ↓
-[5] Chọn địa chỉ + Hẹn giờ (A4, A5)
-        ↓
+        |
+[4] Xem giá thu mua (A3)
+        |
+[5] Chọn địa chỉ và Hẹn giờ (A4, A5)
+        |
 [6] Xác nhận đặt lịch
-        ↓
-[7] Nhận thông báo xác nhận (C1)
-        ↓
-[8] Theo dõi trạng thái đơn (C2)
-        ↓
-[9] Hoàn thành → Đánh giá (E1) + Lịch sử (D1)
+        |
+[7] Nhận thông báo chốt lịch (C1)
+        |
+[8] Theo dõi trạng thái đơn hàng (C2)
+        |
+[9] Hoàn thành -> Đánh giá (E1) và Ghi nhận lịch sử (D1)
 ```
 
-### 🖥️ Luồng 2 — Admin Xử Lý Đơn Hàng (App)
+### Luồng 2 — Người Quản Lý Xử Lý Đơn Hàng
 
-```
-[1] Đăng nhập Admin (B1)
-        ↓
+```text
+[1] Đăng nhập tài khoản quản lý (B1)
+        |
 [2] Xem danh sách đơn hàng mới (F1a)
-    │   Lọc: theo ngày / trạng thái / khu vực
-        ↓
-[3] Mở chi tiết đơn (F1b)
-    │   ├─ Ảnh phế liệu + loại + ước tính khối lượng
-    │   ├─ Thông tin người đặt + địa chỉ
-    │   ├─ Giờ hẹn + bản đồ lộ trình
-    │   └─ Lịch sử thay đổi trạng thái
-        ↓
-[4] Xác nhận / Từ chối / Chỉnh giờ hẹn (F1c)
-    │   → Hệ thống tự gửi thông báo cho người bán (C1)
-        ↓
-[5] Cập nhật "Đang đến" → "Hoàn thành" (F1d)
-    │   → Người bán thấy trạng thái thay đổi real-time (C2)
-        ↓
-[6] Đơn hoàn thành → Người bán đánh giá (E1)
+    |  Lọc theo: ngày / trạng thái / khu vực
+        |
+[3] Xem chi tiết đơn (F1b)
+    |  Bao gồm: Ảnh, phân loại, ước lượng
+    |  Người liên hệ, địa chỉ, giờ hẹn, bản đồ
+        |
+[4] Xác nhận / Từ chối / Chỉnh sửa giờ hẹn (F1c)
+    |  -> Hệ thống tự động báo cho người bán (C1)
+        |
+[5] Cập nhật tiến độ: "Đang đến" -> "Hoàn thành" (F1d)
+    |  -> Người bán cập nhật được tình hình tức thời (C2)
+        |
+[6] Đơn hoàn thành -> Người bán để lại đánh giá (E1)
 ```
 
-### 📦 Danh Sách Tính Năng MVP
+### Danh Sách Tính Năng Cụ Thể Trong MVP
 
-| # | ID | Tính Năng | Lý Do Chọn |
+| # | ID | Tính Năng | Lý Do Lựa Chọn |
 |---|-----|-----------|-----------|
-| 1 | B1 | Đăng ký / Đăng nhập (OTP) | Nền tảng bắt buộc cho cả 2 phía |
-| 2 | A1 | Chụp ảnh phế liệu | Xác minh loại hàng, giảm tranh chấp |
-| 3 | A2 | Chọn loại phế liệu | Định giá chính xác |
-| 4 | A3 | Xem giá real-time | Giá trị cốt lõi, tạo sự tin tưởng |
-| 5 | A4 | Hẹn giờ thu mua | Tính năng chủ lực của sản phẩm |
-| 6 | A5 | Chọn địa chỉ (GPS) | Thiết yếu cho thu mua tại nhà |
-| 7 | C1 | Thông báo xác nhận | Trải nghiệm cơ bản, tránh bỏ lỡ |
-| 8 | C2 | Theo dõi trạng thái đơn | Minh bạch, giảm lo lắng cho người bán |
-| 9 | D1 | Lịch sử giao dịch | Quản lý cá nhân, tạo tin tưởng |
-| 10 | E1 | Đánh giá đơn vị thu mua | Kiểm soát chất lượng dịch vụ |
-| 11 | F2 | Quản lý bảng giá (Admin) | Đảm bảo dữ liệu giá chính xác |
-| 12 | B2 | Hồ sơ người dùng cơ bản | Cần thiết cho quản lý tài khoản |
-| 13 | F1a | Danh sách đơn hàng — Web Dashboard | Admin không thể vận hành nếu thiếu tính năng này |
-| 14 | F1b | Chi tiết đơn hàng | Cung cấp đủ thông tin để Admin ra quyết định |
-| 15 | F1c | Xác nhận / Từ chối / Chỉnh giờ hẹn | Nghiệp vụ cốt lõi của vận hành thu gom |
-| 16 | F1d | Cập nhật trạng thái đơn | Đồng bộ thông tin giữa Admin và người bán |
+| 1 | B1 | Đăng ký / Đăng nhập | Bắt buộc để xác định danh tính hai bên |
+| 2 | A1 | Chụp ảnh phế liệu | Giúp định giá sơ bộ, tránh cãi vã lúc thu gom |
+| 3 | A2 | Chọn loại phế liệu | Cần thiết để áp dụng đúng bảng giá |
+| 4 | A3 | Xem giá cập nhật | Điểm ăn tiền của app, tạo sự minh bạch |
+| 5 | A4 | Hẹn giờ thu mua | Lý do chính để người dùng tải app |
+| 6 | A5 | Chọn địa chỉ | Định vị chuẩn giúp xe tải đến đúng nơi |
+| 7 | C1 | Thông báo chốt lịch | Trải nghiệm cơ bản, giúp người bán an tâm |
+| 8 | C2 | Theo dõi đơn hàng | Giảm bớt sốt ruột cho người chờ bán |
+| 9 | D1 | Lịch sử giao dịch | Giúp người dùng tính toán thu nhập ve chai |
+| 10 | E1 | Đánh giá thu mua | Bộ lọc tự nhiên để loại vựa thu mua làm ăn kém |
+| 11 | F2 | Quản lý bảng giá | Tính năng sống còn của Admin để giá luôn chuẩn |
+| 12 | B2 | Hồ sơ người dùng | Bắt buộc để quản lý tài khoản |
+| 13 | F1a| Danh sách đơn hàng | Dashboard bắt buộc cho Admin điều phối việc |
+| 14 | F1b| Chi tiết đơn hàng | Thông tin cốt lõi để chuẩn bị đúng xe, đúng người |
+| 15 | F1c| Xác nhận / Từ chối | Nghiệp vụ chốt đơn hàng ngày của Admin |
+| 16 | F1d| Cập nhật tiến độ | Đồng bộ thông tin, báo cho khách biết xe sắp tới |
 
 ---
 
 ## 5. Lý Do Lựa Chọn
 
-### ✅ Vì Sao Chọn Các Tính Năng Này?
+### Vì Sao Chọn Các Tính Năng Này?
 
-#### 1. Giải Quyết Đúng Pain Point Cốt Lõi
-> **"Người dùng muốn bán phế liệu nhanh, biết đúng giá, đặt lịch dễ dàng."**
+#### 1. Xử Lý Đúng Vấn đề lớn nhất nhất Của Người Dùng
+Mục tiêu sống còn: **"Bán phế liệu nhanh, biết trước giá, gọi người thu mua dễ dàng."**
+Nhóm tính năng từ A1 đến A5 xử lý trọn vẹn nhu cầu này mà không vẽ vời thêm tiện ích phức tạp.
 
-Bộ tính năng A1–A5 giải quyết hoàn toàn pain point này mà không cần bất kỳ tính năng phụ nào.
+#### 2. Tiêu Chí "Chỉ Cần Đủ Xài"
+Phiên bản đầu không cần đẹp hay hoành tráng, chỉ cần **chạy trơn tru từ lúc đặt đến lúc bán xong**. Luồng đặt lịch 9 bước ở trên đã mang lại giá trị thiết thực ngay tắp lự.
 
-#### 2. Nguyên Tắc "Đủ Để Hoạt Động"
-MVP không cần đẹp — cần **hoạt động được**. Luồng đặt lịch 9 bước ở trên tạo ra giá trị ngay lập tức cho người dùng.
+#### 3. Bắt Buộc Phải Có Tính Năng Quản Trị Hệ Thống (Admin)
+Làm app cho khách xong mà phía thu mua không có màn hình quản lý đơn thì hệ thống chết tắc. Vựa thu mua phải có chỗ để **nhìn thấy đơn -> chốt lịch -> báo xe đang tới**. Thiếu phần quản trị (F1a-F1d) thì khách đặt đơn cũng chẳng ai xử lý.
 
-#### 3. Kiểm Chứng Giả Thuyết Kinh Doanh
-| Giả thuyết | Tính Năng Kiểm Chứng |
+Đây là những thao tác thao tác quản lý dữ liệu cơ bản (CRUD), lập trình nhanh nhưng không thể thiếu để toàn bộ quy trình vận hành được.
+
+#### 4. Những Tính Năng Cắt Bỏ & Lý Do
+
+| Tính Năng Bị Cắt | Lý Do Bỏ Qua Lúc Này |
 |-----------|---------------------|
-| Người dùng sẵn sàng đặt lịch trực tuyến | A4 — Hẹn giờ thu mua |
-| Minh bạch giá tăng tỷ lệ chuyển đổi | A3 — Xem giá real-time |
-| Ảnh giúp định giá chính xác hơn | A1 — Chụp ảnh |
-| Admin có thể xử lý đơn hiệu quả qua app | F1a-F1d — Admin App |
-
-#### 4. Vì Sao Admin Dashboard Là MVP Bắt Buộc
-
-> **Không có Admin Dashboard = hệ thống chỉ nhận đơn nhưng không xử lý được.**
-
-Người bán đặt lịch thành công, nhưng nếu đơn vị thu mua không có công cụ để **thấy đơn → duyệt → cập nhật trạng thái**, toàn bộ luồng phía người dùng sẽ bị "treo" và mất tín nhiệm ngay từ lần đầu.
-
-| Sub-feature | Lý Do Không Thể Thiếu |
-|-------------|----------------------|
-| F1a — Danh sách đơn | Không thể xử lý đơn nếu không biết đơn nào đang chờ |
-| F1b — Chi tiết đơn | Cần ảnh + địa chỉ + giờ hẹn để chuẩn bị xe và nhân sự |
-| F1c — Xác nhận / Từ chối | Nghiệp vụ cốt lõi, trigger thông báo cho người bán |
-| F1d — Cập nhật trạng thái | Đồng bộ "Đang đến / Hoàn thành" để người bán tin tưởng |
-
-**Tại sao Impact = 5, Effort = 2-3 (không phải 4)?**  
-Web dashboard CRUD đơn hàng là tính năng kỹ thuật tương đối đơn giản — không cần AI, không cần tích hợp payment, chỉ cần hiển thị dữ liệu đã có và cho phép thay đổi trạng thái. Effort thấp nhưng tác động vận hành cực kỳ cao.
-
-#### 5. Tính Năng Bị Loại & Lý Do
-
-| Tính Năng | Lý Do Loại Khỏi MVP |
-|-----------|---------------------|
-| 💳 Thanh toán điện tử | Có thể thanh toán tiền mặt trực tiếp, không cần tích hợp phức tạp |
-| 💬 Chat với thu mua | Có thể dùng số điện thoại ban đầu, tích hợp chat tốn effort cao |
-| 🏅 Tích điểm thưởng | Chỉ có giá trị khi đã có lượng người dùng đủ lớn |
-| 📰 Tin tức tái chế | Không ảnh hưởng đến hành vi đặt lịch của người dùng |
-| 🗺️ Quản lý vùng phục vụ | Có thể hard-code vùng phục vụ ban đầu |
+| Thanh toán điện tử | Trả tiền mặt cho nhanh, tích hợp cổng thanh toán mất nhiều tuần code |
+| Chat trực tiếp | Ban đầu cứ gọi điện thoại, làm chat realtime tốn rất nhiều công |
+| Tích điểm, đổi quà | App mới ra chưa có ai dùng, làm tích điểm không giải quyết được gì |
+| Tin tức, đọc báo | Khách lên app để bán ve chai lấy tiền, không phải đọc báo |
+| Vẽ bản đồ vùng phục vụ | Có thể lập trình cứng (hard-code) khu vực ban đầu để tiết kiệm thời gian |
 
 ---
 
 ## 6. Lộ Trình Phát Triển
 
+```text
++----------------------------------------------------------+
+| GIAI ĐOẠN 1 — Ra Mắt MVP (Tháng 1-3)                     |
+|                                                          |
+| Phía người bán (Khách hàng):                             |
+| [x] Đặt lịch thu gom (A1-A5)                             |
+| [x] Đăng ký & Hồ sơ cá nhân (B1, B2)                     |
+| [x] Thông báo & Xem tiến độ (C1, C2)                     |
+| [x] Lịch sử bán & Đánh giá (D1, E1)                      |
+|                                                          |
+| Phía người mua (Admin / Vựa):                            |
+| [x] Xem danh sách đơn hàng (F1a)                         |
+| [x] Xem chi tiết thông tin (F1b)                         |
+| [x] Xử lý chốt lịch / đổi giờ (F1c)                      |
+| [x] Báo tình trạng xe chạy (F1d)                         |
+| [x] Thay đổi bảng giá (F2)                               |
++----------------------------------------------------------+
+         |
+         v Chạy thử thực tế, xem phản hồi
++----------------------------------------------------------+
+| GIAI ĐOẠN 2 — Cải Thiện Dịch Vụ (Tháng 4-6)              |
+| [ ] Nhắn tin nội bộ (E2)                                 |
+| [ ] Tích hợp chuyển khoản Momo/Ngân hàng (D2)            |
+| [ ] Lưu nhiều địa chỉ lấy hàng (B3)                      |
+| [ ] Báo thức nhắc nhở sắp đến giờ (C3)                   |
++----------------------------------------------------------+
+         |
+         v Tăng trưởng người dùng
++----------------------------------------------------------+
+| GIAI ĐOẠN 3 — Mở Rộng Quy Mô (Tháng 7-12)                |
+| [ ] Hệ thống tích điểm, đổi quà (D3)                     |
+| [ ] Tự động báo khi giá ve chai tăng mạnh (C4)           |
+| [ ] Cấu hình bản đồ vùng phục vụ động (F3)               |
+| [ ] Thêm bài viết kiến thức môi trường (E3)              |
++----------------------------------------------------------+
 ```
-┌──────────────────────────────────────────────────────────┐
-│  GIAI ĐOẠN 1 — MVP (Tháng 1-3)                           │
-│                                                           │
-│  👤 Phía người bán (Mobile App)                           │
-│  ✅ Đặt lịch thu gom (A1-A5)                              │
-│  ✅ Xác thực & Hồ sơ (B1, B2)                             │
-│  ✅ Thông báo & Trạng thái (C1, C2)                        │
-│  ✅ Lịch sử + Đánh giá (D1, E1)                           │
-│                                                           │
-│  📱 Phía Admin / Thu mua (App)                            │
-│  ✅ Danh sách đơn hàng (F1a)                              │
-│  ✅ Chi tiết đơn hàng (F1b)                               │
-│  ✅ Xác nhận / Từ chối / Chỉnh giờ (F1c)                  │
-│  ✅ Cập nhật trạng thái đơn (F1d)                         │
-│  ✅ Quản lý bảng giá (F2)                                 │
-└──────────────────────────────────────────────────────────┘
-         ↓ Validate product-market fit
-┌──────────────────────────────────────────────────────────┐
-│  GIAI ĐOẠN 2 — Growth (Tháng 4-6)                        │
-│  🔵 Chat với đơn vị thu mua (E2)                          │
-│  🔵 Thanh toán điện tử (D2)                               │
-│  🟡 Sổ địa chỉ (B3)                                       │
-│  🟡 Nhắc nhở trước giờ (C3)                               │
-└──────────────────────────────────────────────────────────┘
-         ↓ Scale & Retain
-┌──────────────────────────────────────────────────────────┐
-│  GIAI ĐOẠN 3 — Scale (Tháng 7-12)                        │
-│  🔵 Tích điểm thưởng (D3)                                 │
-│  🔵 Thông báo biến động giá (C4)                          │
-│  🔴 Quản lý vùng phục vụ (F3)                             │
-│  🔴 Tin tức tái chế (E3)                                  │
-└──────────────────────────────────────────────────────────┘
-```
-
-
-
-Flappy-Devs — Hệ Thống Thu Gom Phế Liệu*
