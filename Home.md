@@ -1,27 +1,27 @@
-# ♻️ Tổng quan Dự án: App Thu Mua Phế Liệu - ScrapTech
+# ♻️ Tổng quan Dự án: Ứng dụng Thu Mua Phế Liệu ScrapTech
 
 > **"Thu gom minh bạch - Sạch nhà, Xanh đất nước"**
 
-## 📖 1. Mục đích dự án
-**ScrapTech** là một ứng dụng di động thông minh đóng vai trò cầu nối trực tiếp giữa người dân (hộ gia đình, dân văn phòng, cửa hàng nhỏ) có nhu cầu xử lý, thanh lý phế liệu và các đơn vị, cá nhân thu gom. 
+## 1. Mục đích dự án
+**ScrapTech** là ứng dụng di động giúp kết nối trực tiếp những người cần bán phế liệu (hộ gia đình, dân văn phòng, cửa hàng nhỏ) với các vựa thu mua hoặc người thu gom.
 
-Dự án ra đời nhằm số hóa và giải quyết những "nỗi đau" của phương thức thu mua ve chai truyền thống (như thiếu minh bạch về giá, cân đo không chuẩn, thời gian chờ đợi thụ động), từ đó biến việc thanh lý phế liệu trở thành một trải nghiệm **Tiện lợi, Minh bạch và Tiết kiệm thời gian**.
+Dự án được phát triển để giải quyết những phiền toái của việc bán ve chai truyền thống (như không rõ giá cả, hay bị cân thiếu, hoặc phải chực chờ xe đi ngang qua). Mục tiêu là làm cho việc dọn dẹp và thanh lý phế liệu trở nên gọn gàng, minh bạch và đỡ tốn công sức hơn.
 
-## 🎯 2. Mục tiêu cốt lõi
-Dự án hướng tới các mục tiêu chính sau:
-* **Về Trải nghiệm Người dùng:** Khắc phục sự bất tiện của quy trình cũ bằng cách cho phép người dùng chủ động **đặt lịch thu gom tại nhà** và ước tính giá trước qua app.
-* **Về Độ tin cậy:** Xây dựng hệ thống định giá minh bạch và tính năng đánh giá người thu mua, giúp xóa bỏ tâm lý lo ngại bị "ép giá" hay "cân thiếu".
-* **Về Môi trường & Xã hội:** Thúc đẩy thói quen phân loại rác tại nguồn, tăng cường tỷ lệ tái chế các loại rác thải phổ biến (nhựa, giấy, kim loại, đồ điện tử) và góp phần bảo vệ môi trường bền vững.
+## 2. Mục tiêu cốt lõi
+Dự án tập trung vào 3 mục tiêu chính:
+* **Tiện lợi cho người dùng:** Giúp mọi người chủ động đặt lịch thu gom tận nhà và biết trước khoảng giá trị của món đồ mình sắp bán, không cần phải chờ đợi bị động.
+* **Tạo sự tin tưởng:** Cung cấp bảng giá rõ ràng và hệ thống đánh giá người mua, xóa bỏ cảm giác lo lắng bị "ép giá" hay "cân điêu".
+* **Bảo vệ môi trường:** Khuyến khích thói quen phân loại rác tại nhà, giúp tăng tỷ lệ tái chế các vật dụng phổ biến như nhựa, giấy, kim loại và đồ điện tử cũ.
 
 ---
 
-## 🧭 3. Điều hướng Wiki
-Dưới đây là các tài liệu chi tiết trong tiến trình nghiên cứu và phát triển sản phẩm của nhóm:
+## 3. Danh mục tài liệu
+Dưới đây là các tài liệu chi tiết trong quá trình nhóm nghiên cứu và phát triển sản phẩm:
 
-* 📊 **[[Market Research]]**: Nghiên cứu 5 sản phẩm trên thị trường và phân tích cơ hội, thiếu sót.
-* 📈 **[[Business Canvas]]**: Mô hình kinh doanh tinh gọn và Đề xuất giá trị độc nhất của ứng dụng.
-* ⭐ **[[MVP Features]]**: Danh sách các tính năng cốt lõi cho phiên bản đầu tiên, được ưu tiên dựa trên Ma trận Impact-Effort.
-* 🔄 **[[User Flows]]**: Biểu đồ luồng người dùng cho các tính năng quan trọng nhất (VD: Đặt lịch thu gom, Ước tính giá).
+* **[[Market Research]]**: Phân tích các sản phẩm tương tự trên thị trường, tìm ra cơ hội và những điểm cần tránh.
+* **[[Business Canvas]]**: Mô hình kinh doanh và những điểm khác biệt của ScrapTech.
+* **[[MVP Features]]**: Danh sách các tính năng quan trọng nhất cho phiên bản đầu tiên (đã được sắp xếp ưu tiên để làm trước).
+* **[[User Flows]]**: Sơ đồ luồng thao tác của người dùng cho các tính năng chính (ví dụ: cách đặt lịch, cách xem giá).
 
 ---
 *Wiki maintained by **Team Flappy Devs***
