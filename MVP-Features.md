@@ -115,18 +115,18 @@ Dễ Làm   | Ít Hiệu Quả
 | **B2** | Hồ sơ người dùng | 3 | 2 | Việc nhỏ dễ làm | ✅ |
 | **D1** | Lịch sử giao dịch | 4 | 2 | Dễ làm, Hiệu quả cao | ✅ |
 | **E1** | Đánh giá thu mua | 4 | 2 | Dễ làm, Hiệu quả cao | ✅ |
-| **C3** | Nhắc nhở trước giờ | 3 | 2 | Việc nhỏ dễ làm | ⬜ |
-| **B3** | Sổ địa chỉ | 3 | 2 | Việc nhỏ dễ làm | ⬜ |
-| **E2** | Chat với thu mua | 4 | 4 | Cần đầu tư lâu dài | ⬜ |
-| **D2** | Thanh toán điện tử | 4 | 4 | Cần đầu tư lâu dài | ⬜ |
-| **D3** | Tích điểm thưởng | 3 | 3 | Cần đầu tư lâu dài | ⬜ |
-| **C4** | Cảnh báo đổi giá | 3 | 3 | Cần đầu tư lâu dài | ⬜ |
+| **C3** | Nhắc nhở trước giờ | 3 | 2 | Việc nhỏ dễ làm | ❌ |
+| **B3** | Sổ địa chỉ | 3 | 2 | Việc nhỏ dễ làm | ❌ |
+| **E2** | Chat với thu mua | 4 | 4 | Cần đầu tư lâu dài | ❌ |
+| **D2** | Thanh toán điện tử | 4 | 4 | Cần đầu tư lâu dài | ❌ |
+| **D3** | Tích điểm thưởng | 3 | 3 | Cần đầu tư lâu dài | ❌ |
+| **C4** | Cảnh báo đổi giá | 3 | 3 | Cần đầu tư lâu dài | ❌ |
 | **F1a**| Danh sách đơn hàng | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
 | **F1b**| Chi tiết đơn hàng | 5 | 3 | Dễ làm, Hiệu quả cao | ✅ |
 | **F1c**| Xác nhận / Từ chối | 5 | 3 | Dễ làm, Hiệu quả cao | ✅ |
 | **F1d**| Cập nhật tiến độ | 5 | 2 | Dễ làm, Hiệu quả cao | ✅ |
-| **F3** | Quản lý vùng phục vụ| 3 | 4 | Tốn công ít hiệu quả | ⬜ |
-| **E3** | Tin tức tái chế | 2 | 3 | Tốn công ít hiệu quả | ⬜ |
+| **F3** | Quản lý vùng phục vụ| 3 | 4 | Tốn công ít hiệu quả | ❌ |
+| **E3** | Tin tức tái chế | 2 | 3 | Tốn công ít hiệu quả | ❌ |
 
 ---
 
