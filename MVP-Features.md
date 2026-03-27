@@ -1,4 +1,4 @@
-# Flappy-Devs — Hệ Thống Thu Gom Phế Liệu*
+# Flappy-Devs — ScrapTech
 
 > **Tài liệu này mô tả phiên bản đầu tiên (MVP)** cho nền tảng kết nối người bán phế liệu với đơn vị thu mua, sử dụng Ma trận Tác động - Công sức (Impact-Effort Matrix) để xác định ưu tiên tính năng.
 
