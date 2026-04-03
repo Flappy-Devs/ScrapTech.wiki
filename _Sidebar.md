@@ -10,4 +10,4 @@
 **Links nhanh:**
 * [Repository Code](https://github.com/Flappy-Devs/App-thu-mua-phe-lieu)
 * [Bảng Khảo Sát](https://forms.gle/sWQRRdbpM7wfq6HF6)
-* [Figma](https://www.figma.com/make/GU3N7XjXgKfHtd4YfoIKBD/ScrapTech?t=57uIPx8CuHTrNBoY-1)
+* [Figma](https://www.figma.com/design/UXIsClFIjJsntDlTnXaGdJ/Scrap-Tech?t=6zOkqrlCQMJuhGBE-1)
